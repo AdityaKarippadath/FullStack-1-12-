@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Links</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+        .profile-container {
+            display: inline-block;
+            margin: 20px;
+        }
+        img {
+            border: 2px solid #333;
+            border-radius: 10px;
+            width: 200; 
+            height: 200;
+        }
+        a:hover img {
+            border-color: #007bff;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+    <h1>Click an Image to View Profile</h1>
+
+    <div class="profile-container">
+        <a href="1.html" target="_self" title="Go to my profile">
+            <img src="2.jpg" alt="Your profile image">
+        </a>
+        <p>Your Profile</p>
+    </div>
+
+    <div class="profile-container">
+        <a href="2.html" target="_blank" rel="noopener noreferrer" title="Go to friend's profile">
+            <img src="2.jpg" alt="Friend's profile image">
+        </a>
+        <p>Friend's Profile</p>
+    </div>
+</body>
+</html>

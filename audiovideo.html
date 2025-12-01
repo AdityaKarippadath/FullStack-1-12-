@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio and Video Embedding</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 20px;
+        }
+        video, audio {
+            display: block;
+            margin: 15px 0;
+        }
+        .container {
+            margin-bottom: 30px;
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Embedding Audio and Video in HTML</h1>
+    <p>HTML5 provides dedicated tags (<code>&lt;audio&gt;</code> and <code>&lt;video&gt;</code>) to embed media directly, replacing older methods like Flash.</p>
+
+    <div class="container">
+        <h2>1. Audio Embedding using &lt;audio&gt; tag</h2>
+        <p>The <code>controls</code> attribute provides built-in play, pause, and volume controls.</p>
+        
+        <audio controls>
+            <source src="music.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+
+    <div class="container">
+        <h2>2. Video Embedding using &lt;video&gt; tag</h2>
+        <p>You can set specific <code>width</code>, <code>height</code>, and add <code>controls</code>. The <code>poster</code> attribute displays an image before the video starts playing.</p>
+
+        <video controls width="400" height="240" poster="poster_image.jpg">
+            <source src="movie.mp4" type="video/mp4">
+            
+            Your browser does not support the video element.
+        </video>
+    </div>
+
+    <div class="container">
+        <h2>3. Autoplay and Loop (Muted)</h2>
+        <p>Videos often need to be <code>muted</code> to autoplay in modern browsers.</p>
+        <video autoplay loop muted width="250">
+            <source src="movie.mp4" type="video/mp4">
+            Your browser does not support the video element.
+        </video>
+    </div>
+
+</body>
+</html>

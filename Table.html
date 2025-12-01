@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Table Definition</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 50%;
+            margin-top: 15px;
+            font-family: sans-serif;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <p>In HTML, the <code>&lt;table&gt;</code> tag creates a grid structure using a combination of specific tags and attributes to organize data into rows and columns:</p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Tag/Attribute</th>
+                <th>Description</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><code>&lt;table&gt;</code></td>
+                <td>The main container for all table elements.</td>
+            </tr>
+            <tr>
+                <td><code>&lt;tr&gt;</code></td>
+                <td>Defines a **T**able **R**ow (a new horizontal line of cells).</td>
+            </tr>
+            <tr>
+                <td><code>&lt;th&gt;</code></td>
+                <td>Defines a **T**able **H**eader cell (for headings, usually bold text).</td>
+            </tr>
+            <tr>
+                <td><code>&lt;td&gt;</code></td>
+                <td>Defines a **T**able **D**ata cell (for standard cell content).</td>
+            </tr>
+            <tr>
+                <td><code>border</code></td>
+                <td>(Attribute) Adds visible borders to the table and cells.</td>
+            </tr>
+            <tr>
+                <td><code>rowspan</code></td>
+                <td>(Attribute) Merges a cell vertically across multiple rows.</td>
+            </tr>
+            <tr>
+                <td><code>colspan</code></td>
+                <td>(Attribute) Merges a cell horizontally across multiple columns.</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>

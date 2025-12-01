@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timetable - HTML Table Explanation</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 20px;
+        }
+        table {
+            border-collapse: collapse; 
+            margin-top: 15px;
+        }
+        caption {
+            font-size: 1.2em;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        th, td {
+            border: 1px solid #000;
+            padding: 10px; 
+            text-align: center;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        .lunch {
+            background-color: #e0e0e0;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Weekly Timetable using HTML Tables</h1>
+    
+
+    <table >
+        <!-- The caption tag adds a title to the table -->
+        <caption>Class Timetable for Grade 10-A</caption>
+        
+        <thead>
+            <tr>
+                <!-- colspan="6" makes this header span across all 6 columns (Time, Mon, Tue, etc.) -->
+                <th colspan="6">High School Schedule</th>
+            </tr>
+            <tr>
+                <th>Time</th>
+                <th>Monday</th>
+                <th>Tuesday</th>
+                <th>Wednesday</th>
+                <th>Thursday</th>
+                <th>Friday</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>9:00 - 10:00</td>
+                <td>Math</td>
+                <td>Science</td>
+                <td>Math</td>
+                <td>History</td>
+                <td rowspan="2">Art Class<br>(Spans 2 rows)</td>
+            </tr>
+            <tr>
+                <td>10:00 - 11:00</td>
+                <td>English</td>
+                <td>Math</td>
+                <td>Science</td>
+                <td>Geography</td>
+            </tr>
+            <tr>
+                <td>11:00 - 11:30</td>
+                <!-- colspan="5" makes the lunch cell span across all subject columns -->
+                <td colspan="4" class="lunch">Lunch Break</td>
+                <td class="lunch">Lunch Break</td>
+            </tr>
+            <tr>
+                <td>11:30 - 12:30</td>
+                <td>History</td>
+                <td>English</td>
+                <td>P.E.</td>
+                <td>Math</td>
+                <td>Science</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
