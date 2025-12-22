@@ -2,65 +2,206 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Simple HTML5 Tags Example</title>
+    <title>Enhanced HTML5 Tags Example</title>
     <style>
-        body { font-family: sans-serif; margin: 20px; }
-        header, nav, main, aside, footer, article, section, div, span, figure, figcaption {
-            border: 1px solid #ccc;
-            padding: 10px;
-            margin-bottom: 10px;
+        /* General Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            background-color: #f4f4f4;
+            color: #333;
         }
-        header, footer { background-color: #f0f0f0; }
-        nav { background-color: #e9e9e9; }
-        aside { background-color: #ffe5b4; }
-        .generic-div { background-color: lightblue; }
-        .generic-span { color: red; font-weight: bold; }
+
+        a {
+            color: #0077cc;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Layout Containers */
+        header, nav, main, aside, footer, article, section, div, span, figure, figcaption {
+            padding: 15px;
+            margin: 10px auto;
+            border-radius: 8px;
+        }
+
+        header {
+            background-color: #1a73e8;
+            color: white;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #e0e0e0;
+            text-align: center;
+        }
+
+        nav a {
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        main {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 20px auto;
+        }
+
+        section {
+            background-color: #fff;
+            flex: 0 0 65%;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        aside {
+            background-color: #ffe5b4;
+            flex: 0 0 30%;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            min-height: 300px;
+        }
+
+        article {
+            background-color: #f9f9f9;
+            margin: 15px;
+            padding: 15px;
+            border-left: 5px solid #1a73e8;
+        }
+
+        figure {
+            margin: 15px 0;
+            text-align: center;
+        }
+
+        figure img {
+            max-width: 100%;
+            border-radius: 8px;
+        }
+
+        figcaption {
+            font-style: italic;
+            margin-top: 5px;
+        }
+
+        .generic-div {
+            background-color: lightblue;
+            padding: 10px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+
+        .generic-span {
+            color: red;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #1a73e8;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 20px;
+        }
+
+        /* Headings */
+        h1, h2, h3, h4 {
+            margin-top: 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            main {
+                flex-direction: column;
+            }
+
+            section, aside {
+                flex: 0 0 100%;
+                margin: 10px 0;
+            }
+        }
     </style>
 </head>
 <body>
 
     <header>
-        <h1>Page Header</h1>
+        <h1>Website Header</h1>
+        <p>Learn and Explore HTML5 Semantic Tags</p>
     </header>
 
     <nav>
-        Navigation: <a href="#">Home</a> | <a href="#">About</a>
+        <a href="#">Home</a> | 
+        <a href="#">About</a> | 
+        <a href="#">Blog</a> | 
+        <a href="#">Contact</a>
     </nav>
 
     <main>
-        <h2>Main Content Area</h2>
-
         <section>
-            <h3>A Content Section</h3>
-            
-            <article>
-                <h4>An Article</h4>
-                <p>This is a blog post or news item within the section.</p>
+            <h2>Main Content Area</h2>
+
+            <section>
+                <h3>Mountain Topics</h3>
                 
-                <figure>
-                    <img src="3.jpg" alt="Placeholder image">
-                    <figcaption>Mountain image.</figcaption>
-                </figure>
-            </article>
+                <article>
+                    <h4>Article One: Mountains</h4>
+                    <p>Mountains are large landforms that rise prominently above their surroundings, usually forming peaks. They are formed through tectonic forces or volcanism and cover about 22% of the Earth's land surface. Mountains influence climate, serve as habitats for diverse flora and fauna, and provide essential water sources through rivers and glaciers.</p>
+                    <figure>
+                        <img src="3.jpg" alt="Mountain peaks">
+                        <figcaption>Majestic mountain peaks.</figcaption>
+                    </figure>
+                </article>
+
+                <article>
+                    <h4>Article Two: Mountain Scenery</h4>
+                    <p>Mountain scenery offers breathtaking views that attract tourists, hikers, and photographers. Snow-capped peaks, lush green valleys, and cascading waterfalls create stunning landscapes. Observing mountains at sunrise or sunset enhances the beauty, showcasing changing colors and shadows across the terrain.</p>
+                    <figure>
+                        <img src="4.jpg" alt="Mountain landscape">
+                        <figcaption>Beautiful mountain landscape at sunrise.</figcaption>
+                    </figure>
+                </article>
+            </section>
+
+            <section>
+                <h3>Second Section</h3>
+                <article>
+                    <h4>Article Three: Mountain Activities</h4>
+                    <p>Mountains provide opportunities for outdoor activities like hiking, rock climbing, skiing, and camping. Adventure enthusiasts often challenge themselves by summiting peaks or exploring rugged terrain. Eco-tourism in mountain regions also supports conservation and local communities.</p>
+                </article>
+
+                <div class="generic-div">
+                    This is a <strong>&lt;div&gt;</strong> block. 
+                    <span class="generic-span">Inline styling with &lt;span&gt; inside div.</span>
+                </div>
+            </section>
         </section>
 
         <aside>
-            <h3>Sidebar Content</h3>
-            <p>This information is secondary (e.g., related links or ads).</p>
-        </aside>
-        
-        <div class="generic-div">
-            This is a <strong>&lt;div&gt;</strong> tag. It is a block-level container with no semantic meaning.
-            
-            <span class="generic-span">
-                This text is inside a &lt;span&gt; tag, which styles a small portion of text inline.
-            </span>
-        </div>
+            <h3>Sidebar</h3>
+            <p>Related Links:</p>
+            <ul>
+                <li><a href="#">HTML5 Tutorials</a></li>
+                <li><a href="#">CSS Tricks</a></li>
+                <li><a href="#">JavaScript Basics</a></li>
+                <li><a href="#">Mountain Travel Guides</a></li>
+            </ul>
 
+            <h3>Quick Tips</h3>
+            <ol>
+                <li>Use semantic tags for better accessibility.</li>
+                <li>Structure content logically with sections and articles.</li>
+                <li>Style inline elements like &lt;span&gt; for emphasis.</li>
+            </ol>
+        </aside>
     </main>
 
     <footer>
-        <p>&copy; 2025 Website Footer</p>
+        <p>&copy; 2025 HTML5 Semantic Tags Example | All Rights Reserved</p>
     </footer>
 
 </body>
