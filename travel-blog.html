@@ -5,55 +5,153 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Travel Blog Article</title>
     <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Lato:wght@300;400;700&display=swap');
+
         body {
-            font-family: Arial, sans-serif;
+            font-family: 'Roboto', sans-serif;
             margin: 0;
             padding: 0;
             line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
         }
         header {
-            background-color: #f4f4f4;
-            padding: 20px;
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            color: white;
+            padding: 40px 20px;
             text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        header h1 {
+            font-family: 'Lato', sans-serif;
+            font-size: 2.5em;
+            margin: 0;
+        }
+        header p {
+            font-size: 1.2em;
+            margin: 10px 0 0;
         }
         nav {
-            background-color: #333;
+            background-color: #2c3e50;
             color: white;
-            padding: 10px;
+            padding: 15px 20px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
         }
         nav a {
             color: white;
-            margin: 0 15px;
+            margin: 0 20px;
             text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
         }
         nav a:hover {
-            text-decoration: underline;
+            color: #00f2fe;
+            text-decoration: none;
         }
         main {
             display: flex;
-            padding: 20px;
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
         }
         article {
             flex: 3;
-            padding-right: 20px;
+            padding-right: 40px;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin-right: 20px;
+        }
+        article h2 {
+            color: #2c3e50;
+            font-family: 'Lato', sans-serif;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+        article h3 {
+            color: #34495e;
+            font-size: 1.5em;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+        article p {
+            margin-bottom: 20px;
         }
         aside {
             flex: 1;
-            background-color: #f9f9f9;
-            padding: 20px;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        aside h3 {
+            color: #2c3e50;
+            font-family: 'Lato', sans-serif;
+            margin-bottom: 20px;
+        }
+        aside ul {
+            list-style: none;
+            padding: 0;
+        }
+        aside li {
+            margin-bottom: 10px;
+        }
+        aside a {
+            color: #3498db;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        aside a:hover {
+            color: #2980b9;
         }
         footer {
-            background-color: #333;
+            background-color: #2c3e50;
             color: white;
             text-align: center;
-            padding: 10px;
+            padding: 20px;
+            margin-top: 40px;
+        }
+        footer a {
+            color: #00f2fe;
+            text-decoration: none;
+        }
+        footer a:hover {
+            text-decoration: underline;
         }
         img {
             max-width: 100%;
             height: auto;
+            border-radius: 8px;
+            margin: 20px 0;
         }
         video {
             max-width: 100%;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        figure {
+            margin: 20px 0;
+        }
+        figcaption {
+            font-style: italic;
+            color: #7f8c8d;
+            margin-top: 10px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            main {
+                flex-direction: column;
+            }
+            article {
+                padding-right: 0;
+                margin-right: 0;
+                margin-bottom: 20px;
+            }
+            nav a {
+                margin: 0 10px;
+            }
         }
     </style>
 </head>
@@ -84,6 +182,22 @@
                 <source src="placeholder.mp4" type="video/mp4">
                 Your browser does not support the video tag.
             </video>
+            <h3>Best Time to Visit Bali</h3>
+            <p>The best time to visit Bali is during the dry season, from April to September, when the weather is pleasant and there are fewer crowds. However, if you're looking for cheaper rates and a more authentic experience, the wet season from October to March offers lush greenery and fewer tourists.</p>
+            <h3>Travel Tips for Bali</h3>
+            <p>Here are some essential tips to make your Bali trip unforgettable:</p>
+            <ul>
+                <li>Respect local customs and dress modestly when visiting temples.</li>
+                <li>Try authentic Balinese cuisine like Nasi Goreng and Babi Guling.</li>
+                <li>Use ride-hailing apps like Grab for safe and affordable transportation.</li>
+                <li>Stay hydrated and use sunscreen, as the tropical sun can be intense.</li>
+                <li>Negotiate prices politely at markets and always carry small denominations of Rupiah.</li>
+            </ul>
+            <figure>
+                <img src="4.jpg" alt="A vibrant market in Bali with local vendors selling fresh fruits and spices">
+                <figcaption>Local market in Bali</figcaption>
+            </figure>
+            <p>Whether you're seeking adventure, relaxation, or cultural immersion, Bali has it all. Plan your trip wisely, and you'll create memories that last a lifetime. Safe travels!</p>
         </article>
 
         <aside>
@@ -92,6 +206,16 @@
                 <li><a href="article.html">Top 10 Cities in Indonesia</a></li>
                 <li><a href="audiovideo.html">Cultural Festivals Around the World</a></li>
                 <li><a href="index.html">Sustainable Travel Tips</a></li>
+                <li><a href="Forms.html">Travel Planning Checklist</a></li>
+                <li><a href="Table.html">Budget Travel Guide</a></li>
+                <li><a href="HyperLink.html">Hidden Gems in Southeast Asia</a></li>
+            </ul>
+            <h3>Popular Destinations</h3>
+            <ul>
+                <li>Tokyo, Japan</li>
+                <li>Paris, France</li>
+                <li>New York, USA</li>
+                <li>Sydney, Australia</li>
             </ul>
         </aside>
     </main>
