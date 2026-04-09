@@ -1,19 +1,30 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Frames Explanation</title>
+    <title>IFrame Layout</title>
+    <style>
+        body {
+            margin: 0;
+        }
+        .container {
+            display: flex;
+            height: 100vh;
+        }
+        iframe {
+            border: 2px solid black;
+        }
+        .frame1 { width: 33%; }
+        .frame2 { width: 33%; }
+        .frame3 { width: 34%; }
+    </style>
 </head>
-<frameset cols="33%, 33%, *" border="5" frameborder="1">
-    <frame src="4.jpg" name="frame1" noresize scrolling="auto">
-    
-    <frame src="frame_paragraph.html" name="frame2" noresize scrolling="auto">
-    
-    <frame src="frame_hyperlink.html" name="frame3" noresize scrolling="auto">
+<body>
 
-    <noframes>
-        <body>
-            <p>Your browser does not support frames. Please use a modern browser that uses CSS for layout.</p>
-        </body>
-    </noframes>
-</frameset>
+<div class="container">
+    <iframe src="4.jpg" class="frame1"></iframe>
+    <iframe src="frame_paragraph.html" class="frame2"></iframe>
+    <iframe src="frame_hyperlink.html" class="frame3"></iframe>
+</div>
+
+</body>
 </html>
